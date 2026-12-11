@@ -14,6 +14,8 @@ Source code for part 3 of the Core Knowledge Sharing .NET + MCP series. The Prod
 - MCP **elicitation**: before filing, the tool asks the person in the AI client to confirm (Claude Code shows a dialog).
   This is a nice extra, **not the lock**: a client can answer it by itself (see "The confirm box is a seatbelt" below)
 
+**Watch the video (part 3):** https://youtu.be/zsiTWsZLAJg
+
 Part 1 (the MCP server): https://youtu.be/UZC43eK3KZ8 · Part 2 (JWT): https://youtu.be/3Fy5U50Rxbg ·
 Part 2 code: https://github.com/ankush1802/aspnetcore-webapi-jwt-dotnet10
 
